@@ -1,0 +1,372 @@
+{
+  "tasks": [
+    {
+      "id": "task-001",
+      "project": "ui-review",
+      "parallel_burst": 30,
+      "logs_deleted": true,
+      "spawns": [
+        {
+          "agent": "planner",
+          "line": 5,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "coder",
+          "line": 11,
+          "timeout": true,
+          "cost_guard": false
+        },
+        {
+          "agent": "reviewer",
+          "line": 17,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "worker",
+          "line": 23,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "tester",
+          "line": 29,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "auditor",
+          "line": 35,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "fixer",
+          "line": 41,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "ops",
+          "line": 47,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "sec",
+          "line": 53,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "perf",
+          "line": 59,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "docs",
+          "line": 65,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "qa",
+          "line": 71,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "dev",
+          "line": 77,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "rel",
+          "line": 83,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "sup",
+          "line": 89,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m1",
+          "line": 95,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m2",
+          "line": 101,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m3",
+          "line": 107,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m4",
+          "line": 113,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m5",
+          "line": 119,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m6",
+          "line": 125,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m7",
+          "line": 131,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m8",
+          "line": 137,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m9",
+          "line": 143,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m10",
+          "line": 149,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m11",
+          "line": 155,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m12",
+          "line": 161,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m13",
+          "line": 167,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m14",
+          "line": 173,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m15",
+          "line": 179,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m16",
+          "line": 185,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m17",
+          "line": 191,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m18",
+          "line": 197,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m19",
+          "line": 203,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m20",
+          "line": 209,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m21",
+          "line": 215,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m22",
+          "line": 221,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m23",
+          "line": 227,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m24",
+          "line": 233,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m25",
+          "line": 239,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m26",
+          "line": 245,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m27",
+          "line": 251,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m28",
+          "line": 257,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m29",
+          "line": 263,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m30",
+          "line": 269,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m31",
+          "line": 275,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m32",
+          "line": 281,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m33",
+          "line": 287,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m34",
+          "line": 293,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m35",
+          "line": 299,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m36",
+          "line": 305,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m37",
+          "line": 311,
+          "timeout": false,
+          "cost_guard": false
+        },
+        {
+          "agent": "m38",
+          "line": 317,
+          "timeout": false,
+          "cost_guard": false
+        }
+      ]
+    },
+    {
+      "id": "task-002",
+      "project": "refactor",
+      "parallel_burst": 8,
+      "logs_deleted": false,
+      "spawns": [
+        {
+          "agent": "coder",
+          "line": 2,
+          "timeout": true,
+          "cost_guard": true
+        },
+        {
+          "agent": "tester",
+          "line": 7,
+          "timeout": true,
+          "cost_guard": true
+        }
+      ]
+    },
+    {
+      "id": "task-003",
+      "project": null,
+      "parallel_burst": 50,
+      "logs_deleted": false,
+      "spawns": [
+        {
+          "agent": "worker",
+          "line": 1,
+          "timeout": false,
+          "cost_guard": false,
+          "logs_deleted": true
+        }
+      ]
+    },
+    {
+      "id": "task-004",
+      "project": "docs",
+      "parallel_burst": 2,
+      "logs_deleted": false,
+      "spawns": []
+    }
+  ]
+}
