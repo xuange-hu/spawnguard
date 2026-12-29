@@ -22,7 +22,7 @@ spawnguard 把这些信号变成**可复核的证据**：每条结论带 `file:l
 pip install -e .
 
 # 2. 跑一次审计（用自带的真实夹具）
-spawnguard --input config/spawnguard.json --fail-on critical
+spawnguard --input config/spawnguard.json --fail-on none
 
 # 3. 接入 CI 门禁
 spawnguard --input config/spawnguard.json --fail-on critical
