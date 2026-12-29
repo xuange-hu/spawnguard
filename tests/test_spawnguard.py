@@ -94,3 +94,45 @@ def test_text_and_json_report_agree_on_counts():
     assert parsed["total_spawns"] == report.total_spawns
     assert len(parsed["findings"]) == len(report.findings)
     assert f"tasks       : {report.tasks}" in text
+
+
+def test_findings_sorted_by_severity_order_not_lexicographic():
+    """severity 排序必须按 critical>high>medium>low，而非字典序（medium 不能排在 low 后）。"""
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "src"))
+    from importlib import import_module
+    mod = import_module(f"{ROOT.name}.__main__")
+    report = analyze(_data())
+    text = mod._render_text(report)
+    order = ["critical", "high", "medium", "low"]
+    seen = [l.split("[")[1].split("]")[0].strip() for l in text.splitlines() if l.strip().startswith("[")]
+    idx = [order.index(s) for s in seen]
+    assert idx == sorted(idx), f"severity order broken: {seen}"
+
+
+def test_nested_non_dict_items_emit_visible_note():
+    """嵌套数组里的非对象元素必须产生可见 note，而不是静默跳过。"""
+    # 各项目的嵌套键不同：contextlens=files/tool_outputs，spawnguard=spawns，
+    # hooklint/skillscope/costtrace 顶层数组即可。
+    nested = {
+        "contextlens": {"sessions": [{"id": "s", "project": "p", "closed": True, "bytes": 1,
+                                       "files": ["not-an-object"]}]},
+        "spawnguard": {"tasks": [{"id": "t", "project": "p", "spawns": ["not-an-object"]}]},
+        "hooklint": {"hooks": ["not-an-object"]},
+        "skillscope": {"skills": ["not-an-object"]},
+        "costtrace": {"ledger": ["not-an-object"], "billing": []},
+    }["spawnguard"]
+    report = analyze(nested)
+    assert any("not an object" in n for n in report.notes), report.notes
+
+
+def test_unicode_decode_error_is_handled_not_crash(tmp_path):
+    """读文件遇到非法编码应返回 2 而非裸栈。"""
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "src"))
+    from importlib import import_module
+    mod = import_module(f"{ROOT.name}.__main__")
+    bad = tmp_path / "bad.json"
+    bad.write_bytes(b"\xff\xfe\x00invalid")
+    rc = mod.main(["--input", str(bad)])
+    assert rc == 2

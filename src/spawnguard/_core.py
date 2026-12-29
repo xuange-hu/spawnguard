@@ -81,7 +81,10 @@ def analyze(data: dict, *, fan_out_ceiling: int = 50,
         project = task.get("project")
         where = f"tasks[{i}] id={tid}"
         spawns = task.get("spawns") or []
-        n = len(spawns) if isinstance(spawns, list) else 0
+        if not isinstance(spawns, list):
+            r.notes.append(f"{where} spawns is not a list; treated as empty")
+            spawns = []
+        n = len(spawns)
         r.total_spawns += n
         r.tasks += 1
 

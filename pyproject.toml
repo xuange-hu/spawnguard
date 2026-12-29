@@ -9,7 +9,7 @@ description = "guard against AI agent sub-agent fan-out runaway, deterministic s
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "xuange-hu" }]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -17,7 +17,6 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "License :: OSI Approved :: MIT License",
     "Topic :: Security",
     "Topic :: Software Development :: Quality Assurance",
 ]
