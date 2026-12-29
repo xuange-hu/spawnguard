@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spawnguard"
-version = "0.1.0"
+version = "0.1.1"
 description = "guard against AI agent sub-agent fan-out runaway, deterministic spawn caps"
 readme = "README.md"
 requires-python = ">=3.10"

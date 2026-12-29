@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] - 2026-12-29
+
+### Fixed
+- 修复 findings 文本渲染按严重度排序（此前 medium 被字典序排到 low 之后）
+- 修复 spawns 非 list 时抛 TypeError，改为记 note 并置空
 ## [0.1.0] - 2026-12-28
 
 ### Added
