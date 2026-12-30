@@ -4,6 +4,9 @@
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
+**30-second pitch (copy-paste)**
+Stop an AI agent from spawning an unbounded swarm of sub-agents and burning your budget. spawnguard reads agent session logs and counts every sub-agent spawn per task, then fires a deterministic alert when fan-out exceeds the ceiling, when execution logs get deleted, or when a single task spins up more agents than it should — each finding carries a rule ID and the exact spawn line, so you can verify the runaway instead of trusting the meter. Zero-dependency Python, one command, exit=1 on critical for CI.
+
 > **守护 AI Agent 的子代理扇出失控，用确定性上限拦截「一句提示烧掉 7.8 万美元」式灾难。**
 
 **解决谁的什么痛点**：一句提示衍生 826 个平行子代理、烧掉 7.8 万美元，或 639 个子代理烧掉单次会话 58% 额度，且执行日志被自动删除。
